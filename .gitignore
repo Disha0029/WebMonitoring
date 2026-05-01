@@ -1,0 +1,31 @@
+# --- Python & Environment ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.env.local
+
+# --- ML & Data ---
+# Ignore large datasets and training logs
+ML_MINOR/backbone_dataset_10k_final.xlsx
+ML_MINOR/blockchain_temporal_master_dataset.csv
+ML_MINOR/sleeper_node_evidence.csv
+logs/
+scratch/
+
+# --- Blockchain (Hardhat & Node) ---
+blockchain/node_modules/
+blockchain/artifacts/
+blockchain/cache/
+blockchain/deployment.json
+blockchain/.env
+
+# --- Dashboard & OS ---
+dashboard/data/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
